@@ -4,19 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#11110f">
-  <title>FORME — Grooming & Essentials</title>
+  <title>FACET — Grooming & Essentials</title>
   <meta name="description" content="A considered edit of grooming, skincare, hair and everyday essentials.">
   <style>
-    :root{--bg:#f4f2ec;--ink:#171815;--muted:#77786f;--line:#deddd5;--dark:#171815;--lime:#d7f36a;--white:#fffefa;--serif:Georgia,'Times New Roman',serif}
+    :root{--bg:#f4f4f4;--ink:#151515;--muted:#777;--line:#dedede;--dark:#111;--lime:#c9c9c9;--white:#fff;--serif:Georgia,'Times New Roman',serif}
     *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}button,input,select{font:inherit}button{cursor:pointer}
     .announcement{background:var(--lime);text-align:center;padding:10px 16px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
     header{height:76px;padding:0 5.5%;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:5}
     .logo{font-size:25px;letter-spacing:.18em;font-weight:900;text-decoration:none;color:var(--ink)}.logo span{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:0}
     nav{display:flex;gap:28px}nav a{font-size:11px;text-transform:uppercase;letter-spacing:.13em;text-decoration:none;color:var(--ink)}
     .cart-button{border:1px solid var(--ink);background:transparent;padding:11px 16px;font-size:10px;letter-spacing:.13em;text-transform:uppercase}.cart-button b{background:var(--lime);padding:3px 6px;margin-left:7px}
-    .hero{min-height:570px;padding:7vw 8%;display:grid;grid-template-columns:1.05fr .95fr;gap:5%;align-items:center;background:#e8e7df}
+    .hero{min-height:570px;padding:7vw 8%;display:grid;grid-template-columns:1.05fr .95fr;gap:5%;align-items:center;background:#e8e8e8}
     .eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:700}.hero h1{font-family:var(--serif);font-size:clamp(58px,8vw,112px);line-height:.91;font-weight:400;letter-spacing:-.06em;margin:24px 0}.hero h1 em{font-weight:400}.hero p{max-width:390px;color:#62635b;line-height:1.8;font-size:14px}.cta{display:inline-block;margin-top:22px;background:var(--dark);color:white;text-decoration:none;padding:17px 24px;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
-    .hero-art{height:410px;position:relative;overflow:hidden;background:#c9c8bd;display:flex;align-items:center;justify-content:center}.hero-art:before{content:"";position:absolute;width:270px;height:340px;border-radius:48% 48% 8px 8px;background:linear-gradient(140deg,#e7e5d9,#99998e);transform:rotate(-8deg);box-shadow:30px 28px 0 #b6b5aa}.hero-art:after{content:"FORME / 001";position:absolute;bottom:22px;right:24px;font-size:10px;letter-spacing:.2em}
+    .hero-art{height:410px;position:relative;overflow:hidden;background:#c9c9c9;display:flex;align-items:center;justify-content:center}.hero-art:before{content:"";position:absolute;width:270px;height:340px;border-radius:48% 48% 8px 8px;background:linear-gradient(140deg,#e7e5d9,#99998e);transform:rotate(-8deg);box-shadow:30px 28px 0 #b6b5aa}.hero-art:after{content:"FACET / 001";position:absolute;bottom:22px;right:24px;font-size:10px;letter-spacing:.2em}
     .bottle{position:relative;z-index:1;width:130px;height:220px;border-radius:12px 12px 24px 24px;background:linear-gradient(90deg,#282a25,#51534a 50%,#24251f);box-shadow:18px 22px 35px #5556;display:flex;align-items:center;justify-content:center;color:#e8e7df;writing-mode:vertical-rl;letter-spacing:.3em;font-size:10px}.bottle:before{content:"";position:absolute;top:-30px;width:48px;height:32px;background:#252620;border-radius:5px 5px 0 0}
     .ticker{padding:18px 5%;display:flex;justify-content:space-between;gap:20px;border-bottom:1px solid var(--line);font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);flex-wrap:wrap}
     .shop{padding:90px 5.5%}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:32px}.section-head h2{font-family:var(--serif);font-weight:400;font-size:52px;letter-spacing:-.04em;margin:10px 0 0}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:transparent;padding:10px 14px;font-size:9px;letter-spacing:.12em;text-transform:uppercase}.filter.active{background:var(--dark);color:white;border-color:var(--dark)}
@@ -32,26 +32,26 @@
   </style>
 </head>
 <body>
-  <div class="announcement">A considered routine. No shortcuts, no noise.</div>
+  <div class="announcement">REFINE YOUR EDGE. — GROOMING, SKINCARE & EVERYDAY ESSENTIALS.</div>
   <header>
-    <a class="logo" href="#">FORME<span>.</span></a>
+    <a class="logo" href="#">FACET<span>.</span></a>
     <nav><a href="#shop">Shop all</a><a href="#philosophy">Our approach</a><a href="#footer">Contact</a></nav>
     <button class="cart-button" id="openCart">Bag <b id="cartCount">0</b></button>
   </header>
   <main>
     <section class="hero">
-      <div><div class="eyebrow">The everyday edit / 001</div><h1>Look good.<br><em>Feel</em> like you.</h1><p>Thoughtful grooming and everyday essentials. Build a routine around taking care of yourself — not chasing someone else's standard.</p><a class="cta" href="#shop">Explore the edit&nbsp; ↘</a></div>
-      <div class="hero-art" aria-label="Minimal FORME grooming product illustration"><div class="bottle">DAILY FORMULA</div></div>
+      <div><div class="eyebrow">THE FACET EDIT / 001</div><h1>Refine<br><em>your</em> edge.</h1><p>A considered edit of grooming, skincare and everyday essentials. Build a sharper routine with products chosen for everyday use.</p><a class="cta" href="#shop">Discover FACET&nbsp; ↘</a></div>
+      <div class="hero-art" aria-label="Minimal FACET grooming product illustration"><div class="bottle">DAILY FORMULA</div></div>
     </section>
-    <div class="ticker"><span>Simple routines</span><span>Everyday essentials</span><span>Less, but better</span><span>Made for real life</span></div>
+    <div class="ticker"><span>Refined routines</span><span>Grooming essentials</span><span>Form meets function</span><span>Made for real life</span></div>
     <section class="shop" id="shop">
       <div class="section-head"><div><div class="eyebrow">The collection</div><h2>Shop the essentials</h2></div><input class="search" id="search" type="search" placeholder="Search products…"></div>
       <div class="filters" id="filters"><button class="filter active" data-filter="All">All</button><button class="filter" data-filter="Skincare">Skincare</button><button class="filter" data-filter="Hair">Hair</button><button class="filter" data-filter="Grooming">Grooming</button><button class="filter" data-filter="Lifestyle">Lifestyle</button></div>
       <div class="products" id="products" style="margin-top:24px"></div>
     </section>
-    <section class="note" id="philosophy"><h2>Consistency over<br>complication.</h2><p>Good grooming is about feeling comfortable and confident in your own skin. Start with the basics, patch-test new skincare, and choose what works for you. You don't need an extreme routine to look after yourself.</p></section>
+    <section class="note" id="philosophy"><h2>Refinement through<br>consistency.</h2><p>Good grooming is about feeling comfortable and confident in your own skin. Start with the basics, patch-test new skincare, and choose what works for you. You don't need an extreme routine to look after yourself.</p></section>
   </main>
-  <footer id="footer"><div><a class="logo" href="#">FORME<span>.</span></a><p>A concept storefront for everyday grooming and self-care essentials. Product listings and prices are sample content.</p></div><div><div class="eyebrow" style="color:#a8a99f">Customer care</div><p>Questions about an order?<br>hello@forme.example<br><br>© 2026 FORME STUDIO</p></div></footer>
+  <footer id="footer"><div><a class="logo" href="#">FACET<span>.</span></a><p>A concept storefront for everyday grooming and self-care essentials. Product listings and prices are sample content.</p></div><div><div class="eyebrow" style="color:#a8a99f">Customer care</div><p>Questions about an order?<br>hello@forme.example<br><br>© 2026 FACET STUDIO</p></div></footer>
 
   <div class="overlay" id="cartOverlay" aria-hidden="true"><aside class="drawer" role="dialog" aria-modal="true" aria-label="Shopping bag"><div class="drawer-head"><h2>Your bag</h2><button class="close" id="closeCart" aria-label="Close bag">×</button></div><div class="cart-items" id="cartItems"></div><div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">0 kr</strong></div><button class="checkout" id="checkoutButton">Continue to checkout</button></div></aside></div>
   <div class="modal-wrap" id="checkoutModal"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle"><div id="checkoutContent"><div class="eyebrow">Almost yours</div><h2 id="checkoutTitle">Checkout</h2><p>Enter your details to review this demo order. No payment will be taken.</p><form id="checkoutForm"><label class="field"><span>Email address</span><input type="email" name="email" placeholder="you@example.com" required></label><label class="field"><span>Full name</span><input name="name" autocomplete="name" required></label><label class="field"><span>Delivery address</span><input name="address" autocomplete="street-address" required></label><div class="form-row"><label class="field"><span>Postcode</span><input name="postcode" autocomplete="postal-code" required></label><label class="field"><span>City</span><input name="city" autocomplete="address-level2" required></label></div><label class="field"><span>Delivery</span><select name="delivery"><option>Standard delivery — free</option><option>Express delivery — 49 kr</option></select></label><div class="secure-note">Demo checkout only. This site is not connected to a payment processor and does not collect card details. Add Stripe or another provider before accepting real orders.</div><div class="subtotal"><span>Order total</span><strong id="checkoutTotal">0 kr</strong></div><button class="checkout" type="submit">Place demo order</button></form></div><button class="close" id="closeCheckout" style="position:absolute;right:calc(max(18px, (100vw - 520px)/2 + 22px));top:calc(max(18px, (100vh - 92vh)/2 + 16px))" aria-label="Close checkout">×</button></div></div>
